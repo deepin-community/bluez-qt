@@ -1,3 +1,9 @@
+bluez-qt (5.103.0-1deepin1) unstable; urgency=medium
+
+  * Bump version to 5.103.0-1deepin1
+
+ -- pengfeixx <913890897@qq.com>  Tue, 15 Dec 2026 15:32:24 +0800
+
 bluez-qt (5.103.0-1) unstable; urgency=medium
 
   [ Aurélien COUDERC ]
